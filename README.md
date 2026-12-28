@@ -1,0 +1,52 @@
+# Fantasy Auto Battler: playtests
+
+A single-player fantasy auto battler for Windows, still in the making. Hire heroes, build a team around their traits, and march through 40 rounds to the gates of Hell.
+
+**[Download the newest version](../../releases/latest)**: take the file that ends in `playtest.zip`. You need no GitHub account. The "Source code" files hold only this page, not the game.
+
+---
+
+## Playtest guide, version 0.10.2
+
+### Start
+
+1. Unpack the whole ZIP into a new folder. Don't start the game from inside the ZIP.
+2. Start `FantasyAutoBattler.exe`. Windows may warn about an unknown publisher, because the game is not signed.
+3. New to the game? Press **Begin the campaign**. A guide shows you what to hire and where to place it in the first five rounds, which have a fixed shop. The same campaign goes on after them. "Skip the guide" ends it at any time.
+   If you know auto battlers, choose "New campaign" and switch the guide off. **Hard** is for people who have won on Normal.
+
+The game saves as you play. You can quit at any time and go on later. It needs no internet connection and sends nothing.
+"How to play" in the menu explains everything by topic. The Codex (key K) lists every hero, trait and item. Point at anything to see what it does. Hold Shift for every detail.
+
+If you played an older version, your campaign goes on with today's heroes and traits, and the menu says so. For this test please begin a new one.
+
+Play at least one campaign to the end, won or lost. Please don't read about builds first. We want to see what you find.
+
+### Questions
+
+**The game asks you itself.** When a campaign is over, press "What did you think?" and choose from 1 to 5. If you stop earlier, the same questions are in the menu under "How to play".
+Nine short questions and one box for your own words. Answer what you like. It takes about two minutes.
+
+If you have more to say, write it down in your own words:
+
+1. When did you stop playing, and what made you stop?
+2. Which hero and which boss do you remember, and why?
+3. Was there a hero you looked for and never found? What did you do then?
+4. Did you change your plan during the campaign? What made you do it?
+5. A fight you lost: did you know why, and what did you change?
+6. The guide: what was still unclear in round 6? What did it explain that you already knew?
+7. Have you played auto battlers before? How large is your screen?
+
+### What to send back
+
+- The playtest file. In the game: menu, "How to play", **"Export my playtest log"**. A folder opens, with a file called "Playtest" and the date.
+  It holds your answers, teams, items, purchases, fights and which hints you saw. Nothing about you, except what you write yourself. You can open it and read it.
+- Whatever you wrote down.
+- After a crash, also `Player.log` from the same folder. **That one contains your Windows user name.**
+
+### Known limits
+
+- The figures are simple shapes, and music and sounds are made by code. They will be replaced.
+- Records are only for this computer.
+- Mouse and keyboard only. Keys can be changed under Settings.
+- A fight ends after 80 seconds as a draw, which counts as a loss.
