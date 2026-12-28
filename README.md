@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.10.8
+## Playtest guide, version 0.14.1
 
 ### Start
 
@@ -14,7 +14,11 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 2. Start `FantasyAutoBattler.exe`. Windows may warn about an unknown publisher, because the game is not signed.
    On Linux, start `FantasyAutoBattler.x86_64`; `README_LINUX.txt` says more.
 3. New to the game? Press **Begin the campaign**. A guide shows you what to hire and where to place it in the first five rounds, which have a fixed shop. The same campaign goes on after them. "Skip the guide" ends it at any time.
+   Never played an auto battler? You are exactly who we need. You hire heroes between fights and place them, and they fight on their own.
+   Heroes who share a trait make each other stronger, and three copies of one hero become a stronger one. The guide shows the rest.
    If you know auto battlers, choose "New campaign" and switch the guide off. **Hard** is for people who have won on Normal.
+
+Want to see a hero up close? Open the Codex (key K) or click a unit on the board, and press **View card**.
 
 The game saves as you play. You can quit at any time and go on later. It needs no internet connection and sends nothing.
 "How to play" in the menu explains everything by topic. The Codex (key K) lists every hero, trait and item. Point at anything to see what it does. Hold Shift for every detail.
@@ -25,8 +29,8 @@ Play at least one campaign to the end, won or lost. Please don't read about buil
 
 ### Questions
 
-**The game asks you itself.** When a campaign is over, press "What did you think?" and choose from 1 to 5. If you stop earlier, the same questions are in the menu under "How to play".
-Eleven short questions and one box for your own words. Answer what you like. It takes about three minutes.
+**The game asks you itself.** When a campaign is over, press "What did you think?" and choose your answers. If you stop earlier, the same questions are in the menu under "How to play".
+Fourteen short questions on two pages, and a box for your own words. Press "Save answers" on the second page. Answer what you like. It takes about four minutes.
 
 If you have more to say, write it down in your own words:
 
@@ -43,13 +47,13 @@ If you have more to say, write it down in your own words:
 ### What to send back
 
 - The playtest file. In the game: menu, "How to play", **"Export my playtest log"**. A folder opens, with a file called "Playtest" and the date.
-  It holds your answers, teams, items, purchases, fights and which hints you saw. Nothing about you, except what you write yourself. You can open it and read it.
+  It holds your answers, teams, items, purchases, gold, fights and which hints you saw. Nothing about you, except what you write yourself. You can open it and read it.
 - Whatever you wrote down.
 - After a crash, also `Player.log` from the same folder. **That one contains your Windows user name.**
 
 ### Known limits
 
-- The figures are simple shapes, and music and sounds are made by code. They will be replaced.
+- The figures on the board are still simple shapes, and sounds are made by code. They will be replaced. Stages, cards, icons and menus have their real pictures now.
 - Records are only for this computer.
 - Mouse and keyboard only. Keys can be changed under Settings.
 - A fight ends after 80 seconds as a draw, which counts as a loss.
