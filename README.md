@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.10.5
+## Playtest guide, version 0.10.8
 
 ### Start
 
@@ -26,7 +26,7 @@ Play at least one campaign to the end, won or lost. Please don't read about buil
 ### Questions
 
 **The game asks you itself.** When a campaign is over, press "What did you think?" and choose from 1 to 5. If you stop earlier, the same questions are in the menu under "How to play".
-Nine short questions and one box for your own words. Answer what you like. It takes about two minutes.
+Eleven short questions and one box for your own words. Answer what you like. It takes about three minutes.
 
 If you have more to say, write it down in your own words:
 
@@ -36,7 +36,9 @@ If you have more to say, write it down in your own words:
 4. Did you change your plan during the campaign? What made you do it?
 5. A fight you lost: did you know why, and what did you change?
 6. The guide: what was still unclear in round 6? What did it explain that you already knew?
-7. Have you played auto battlers before? How large is your screen?
+7. An ability you noticed in a fight: what did it do? And one you never understood?
+8. Would a second campaign be different from the first? How?
+9. Have you played auto battlers before? How large is your screen?
 
 ### What to send back
 
