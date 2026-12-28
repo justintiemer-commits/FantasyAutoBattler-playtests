@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.15.0
+## Playtest guide, version 0.15.1
 
 ### Start
 
