@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows, still in the making. Hire hero
 
 ---
 
-## Playtest guide, version 0.10.2
+## Playtest guide, version 0.10.3
 
 ### Start
 
