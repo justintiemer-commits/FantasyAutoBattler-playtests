@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.14.1
+## Playtest guide, version 0.15.0
 
 ### Start
 
@@ -53,7 +53,7 @@ If you have more to say, write it down in your own words:
 
 ### Known limits
 
-- The figures on the board are still simple shapes, and sounds are made by code. They will be replaced. Stages, cards, icons and menus have their real pictures now.
+- The characters on the board are new and move for the first time. Tell us who looks stiff or is hard to recognize. Sounds are still made by code and will be replaced.
 - Records are only for this computer.
 - Mouse and keyboard only. Keys can be changed under Settings.
 - A fight ends after 80 seconds as a draw, which counts as a loss.
