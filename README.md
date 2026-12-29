@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.17.0
+## Playtest guide, version 0.19.2
 
 ### Start
 
@@ -49,11 +49,11 @@ If you have more to say, write it down in your own words:
 - The playtest file. In the game: menu, "How to play", **"Export my playtest log"**. A folder opens, with a file called "Playtest" and the date.
   It holds your answers, teams, items, purchases, gold, fights and which hints you saw. Nothing about you, except what you write yourself. You can open it and read it.
 - Whatever you wrote down.
-- After a crash, also `Player.log` from the same folder. **That one contains your Windows user name.**
+- After a crash, start the game once more and export again. The file then also holds the log of the crash. Your name and that of your computer are taken out of it.
 
 ### Known limits
 
-- The characters on the board are new and move for the first time. Tell us who looks stiff or is hard to recognize. Sounds are still made by code and will be replaced.
+- The characters on the board are new and move for the first time. Tell us who looks stiff or is hard to recognize. All sounds are new. Tell us which one annoys you, which is too loud, and which you never noticed.
 - New in this version: components combine right in the armory, every item works the same on every hero, and dragons and beasts hit harder. Tongs break the items of a hero into components. Tell us which odd combination worked for you.
 - Also new: press V in a fight for a recap that follows it, or that shows the last fight. Tell us which number you looked for and did not find.
 - Records are only for this computer.
