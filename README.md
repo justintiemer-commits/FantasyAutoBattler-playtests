@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.23.0
+## Playtest guide, version 0.24.0
 
 ### Start
 
@@ -53,9 +53,10 @@ If you have more to say, write it down in your own words:
 
 ### Known limits
 
-- New in this version: every character on the battlefield, with moves of its own, six new heroes, and fights that look like an anime. Tell us who looks stiff or is hard to tell apart in a full fight, and whether the freezes, the camera and the pictures that slide in are right or too much.
-- All rule texts are new. "Adjacent" always means one of the 6 hexes that touch a unit. Tell us which text you still had to guess about.
-- All sounds are new. Tell us which one annoys you, which is too loud, and which you never noticed. Press V in a fight for a recap that follows it, or that shows the last fight.
+- New in this version: the eight stages have 3D scenery, moving air and background sounds that grow toward the boss, short films lead from one stage to the next, bosses fall in their own way, rewards are revealed, and the shop has new cards. Tell us whether the background sounds are too loud or too quiet, whether the films and reward scenes hold you up after a while, and whether you find heroes in the shop as quickly as before.
+- Every character got a new body and moves of its own in 0.23.0. Tell us who looks stiff or is hard to tell apart in a full fight.
+- "Adjacent" always means one of the 6 hexes that touch a unit. Tell us which text you still had to guess about.
+- Press V in a fight for a recap that follows it, or that shows the last fight.
 - Records are only for this computer.
 - Mouse and keyboard only. Keys can be changed under Settings.
 - A fight ends after 80 seconds as a draw, which counts as a loss.
