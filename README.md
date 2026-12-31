@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.24.0
+## Playtest guide, version 0.24.2
 
 ### Start
 
@@ -53,7 +53,9 @@ If you have more to say, write it down in your own words:
 
 ### Known limits
 
-- New in this version: the eight stages have 3D scenery, moving air and background sounds that grow toward the boss, short films lead from one stage to the next, bosses fall in their own way, rewards are revealed, and the shop has new cards. Tell us whether the background sounds are too loud or too quiet, whether the films and reward scenes hold you up after a while, and whether you find heroes in the shop as quickly as before.
+- New in this version: every hero has its own Veteran and Mythic look with a glowing weapon. You win a Veteran skin with a victory on Normal and a Mythic one on Hard, and see all of them in the menu under "Skins". Tell us whether the glow helps or hides what happens in a fight.
+- Also new: the game warns before buying XP, taking a boon or swapping heroes takes something away, and the eye on a shop card turns a hero around. Tell us whether the warnings help or are too much to read.
+- The stages got scenery, background sounds and short films in 0.24.0. Tell us whether the sounds are too loud or too quiet, and whether the films hold you up after a while.
 - Every character got a new body and moves of its own in 0.23.0. Tell us who looks stiff or is hard to tell apart in a full fight.
 - "Adjacent" always means one of the 6 hexes that touch a unit. Tell us which text you still had to guess about.
 - Press V in a fight for a recap that follows it, or that shows the last fight.
