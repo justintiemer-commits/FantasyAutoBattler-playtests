@@ -6,14 +6,14 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.24.2
+## Playtest guide, version 0.25.0
 
 ### Start
 
 1. Unpack the whole ZIP into a new folder. Don't start the game from inside the ZIP.
 2. Start `FantasyAutoBattler.exe`. Windows may warn about an unknown publisher, because the game is not signed.
    On Linux, start `FantasyAutoBattler.x86_64`; `README_LINUX.txt` says more.
-3. New to the game? Press **Begin the campaign**. A guide shows you what to hire and where to place it in the first five rounds, which have a fixed shop. The same campaign goes on after them. "Skip the guide" ends it at any time.
+3. New to the game? Press **Begin the campaign**. A guide shows you what to hire and where to place it in the first eight rounds. The same campaign goes on after them. "Skip the guide" ends it at any time.
    Never played an auto battler? You are exactly who we need. You hire heroes between fights and place them, and they fight on their own.
    Heroes who share a trait make each other stronger, and three copies of one hero become a stronger one. The guide shows the rest.
    If you know auto battlers, choose "New campaign" and switch the guide off. **Hard** is for people who have won on Normal.
@@ -39,7 +39,7 @@ If you have more to say, write it down in your own words:
 3. Was there a hero you looked for and never found? What did you do then?
 4. Did you change your plan during the campaign? What made you do it?
 5. A fight you lost: did you know why, and what did you change?
-6. The guide: what was still unclear in round 6? What did it explain that you already knew?
+6. The guide: what was still unclear in round 9? What did it explain that you already knew?
 7. An ability you noticed in a fight: what did it do? And one you never understood?
 8. Would a second campaign be different from the first? How?
 9. Have you played auto battlers before? How large is your screen?
@@ -53,8 +53,10 @@ If you have more to say, write it down in your own words:
 
 ### Known limits
 
-- New in this version: every hero has its own Veteran and Mythic look with a glowing weapon. You win a Veteran skin with a victory on Normal and a Mythic one on Hard, and see all of them in the menu under "Skins". Tell us whether the glow helps or hides what happens in a fight.
-- Also new: the game warns before buying XP, taking a boon or swapping heroes takes something away, and the eye on a shop card turns a hero around. Tell us whether the warnings help or are too much to read.
+- New in this version: before the first round, three people each offer a gift, and you keep one for the whole campaign. Tell us why you took yours, whether it changed what you bought or where you put your heroes, and whether you noticed when it awoke after round 15.
+- Hard is harder than before. Tell us in which round you lost, and whether it felt fair.
+- Also new: roads at the crossroads that last for the whole campaign, a free new choice for each boon, a guide of eight rounds, and three films at the end of a campaign.
+- Heroes in Veteran and Mythic looks now wear armor and jewelry of their own. Tell us if something hides a face or gets in the way in a fight.
 - The stages got scenery, background sounds and short films in 0.24.0. Tell us whether the sounds are too loud or too quiet, and whether the films hold you up after a while.
 - Every character got a new body and moves of its own in 0.23.0. Tell us who looks stiff or is hard to tell apart in a full fight.
 - "Adjacent" always means one of the 6 hexes that touch a unit. Tell us which text you still had to guess about.
