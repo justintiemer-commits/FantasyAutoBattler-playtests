@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.26.0
+## Playtest guide, version 0.26.3
 
 ### Start
 
@@ -16,7 +16,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 3. New to the game? Press **Begin the campaign**. A guide shows you what to hire and where to place it in the first eight rounds. The same campaign goes on after them. "Skip the guide" ends it at any time.
    Never played an auto battler? You are exactly who we need. You hire heroes between fights and place them, and they fight on their own.
    Heroes who share a trait make each other stronger, and three copies of one hero become a stronger one. The guide shows the rest.
-   If you know auto battlers, choose "New campaign" and switch the guide off. **Hard** is for people who have won on Normal.
+   If you know auto battlers, choose "New campaign" and switch the guide off. **Hard** is for people who have won on Normal, and adds gifts and endless rounds.
 
 Want to see a hero up close? Open the Codex (key K) or click a unit on the board, and press **View card**.
 
@@ -53,8 +53,9 @@ If you have more to say, write it down in your own words:
 
 ### Known limits
 
-- New in this version: a commander stands beside your board and answers what happens. Choose one under "Commander" in the menu. Tell us whether you noticed the gestures, whether they drew your eye from the fight, and whether you would play for the other looks.
-- New since 0.25.0: before the first round, three people each offer a gift, and you keep one for the whole campaign. Tell us why you took yours, whether it changed what you bought or where you put your heroes, and whether you noticed when it awoke after round 15.
+- New in this version: gifts and endless rounds belong to Hard. On Normal the campaign is complete when round 40 is won. On Hard the same army marches on after you choose a skin. Tell us how hard Normal felt, and how far you came in the endless rounds on Hard.
+- New since 0.26.0: a commander stands beside your board and answers what happens. Choose one under "Commander" in the menu. Tell us whether you noticed the gestures, whether they drew your eye from the fight, and whether you would play for the other looks.
+- New since 0.25.0, and now only on Hard: before the first round, three people each offer a gift, and you keep one for the whole campaign. Tell us why you took yours, whether it changed what you bought or where you put your heroes, and whether you noticed when it awoke after round 15.
 - Hard is harder than before. Tell us in which round you lost, and whether it felt fair.
 - Also new: roads at the crossroads that last for the whole campaign, a free new choice for each boon, a guide of eight rounds, and three films at the end of a campaign.
 - Heroes in Veteran and Mythic looks now wear armor and jewelry of their own. Tell us if something hides a face or gets in the way in a fight.
