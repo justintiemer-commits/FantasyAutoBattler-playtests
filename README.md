@@ -6,7 +6,7 @@ A single-player fantasy auto battler for Windows and, untested so far, Linux. It
 
 ---
 
-## Playtest guide, version 0.25.0
+## Playtest guide, version 0.26.0
 
 ### Start
 
@@ -53,7 +53,8 @@ If you have more to say, write it down in your own words:
 
 ### Known limits
 
-- New in this version: before the first round, three people each offer a gift, and you keep one for the whole campaign. Tell us why you took yours, whether it changed what you bought or where you put your heroes, and whether you noticed when it awoke after round 15.
+- New in this version: a commander stands beside your board and answers what happens. Choose one under "Commander" in the menu. Tell us whether you noticed the gestures, whether they drew your eye from the fight, and whether you would play for the other looks.
+- New since 0.25.0: before the first round, three people each offer a gift, and you keep one for the whole campaign. Tell us why you took yours, whether it changed what you bought or where you put your heroes, and whether you noticed when it awoke after round 15.
 - Hard is harder than before. Tell us in which round you lost, and whether it felt fair.
 - Also new: roads at the crossroads that last for the whole campaign, a free new choice for each boon, a guide of eight rounds, and three films at the end of a campaign.
 - Heroes in Veteran and Mythic looks now wear armor and jewelry of their own. Tell us if something hides a face or gets in the way in a fight.
